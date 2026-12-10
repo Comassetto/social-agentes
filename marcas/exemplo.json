@@ -1,0 +1,18 @@
+{
+  "id": "exemplo",
+  "nome": "Padaria Trigo Bom (exemplo)",
+  "segmento": "padaria e confeitaria de bairro",
+  "cidade": "Santa Cruz do Sul, RS",
+  "publico": "moradores do bairro, de 25 a 55 anos, que compram pão no dia a dia e encomendam bolo e salgado pra aniversário",
+  "tom_de_voz": "próximo e simples, como o atendente que conhece o cliente pelo nome; sem gíria forçada",
+  "pilares": ["produtos do dia", "bastidores da produção", "encomendas de bolo e salgado", "dicas e curiosidades sobre pão"],
+  "termos_pesquisa": ["padaria", "pão caseiro", "bolo de aniversário"],
+  "cores": ["#7a4a1e marrom", "#f3e6d0 creme", "#2f5d3a verde"],
+  "horarios_preferidos": ["07:30", "11:30", "17:30"],
+  "chamadas": ["encomendar pelo WhatsApp", "passar na loja", "responder no direct"],
+  "restricoes": [
+    "não falar de preço nem de promoção",
+    "não prometer entrega no mesmo dia",
+    "não mostrar produto que a padaria não faz"
+  ]
+}

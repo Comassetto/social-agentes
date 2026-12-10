@@ -1,0 +1,7 @@
+.venv/
+.env
+dados/
+__pycache__/
+*.bak-*
+LEIA.md
+abrir-sistema.bat
